@@ -1,2 +1,9 @@
-# honeyburn
-HoneyBurn supplement overview with information about ingredients, usage details, shipping, refunds and product availability.
+# HoneyBurn
+
+HoneyBurn is a metabolism support supplement that has gained attention online.
+
+You can read a detailed overview of the supplement here:
+
+[HoneyBurn](https://honeyburn.supplements.guide/)
+
+The page explains ingredients, usage information, shipping details and refund policy.
